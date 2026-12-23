@@ -133,6 +133,7 @@ h1,h2,h3{font-family:var(--display);text-wrap:balance;letter-spacing:-0.02em;lin
 .product .pname{white-space:nowrap}
 .product .plogo{width:52px;height:52px;border-radius:12px;flex:none;display:flex;align-items:center;justify-content:center;background:var(--c);color:#fff}
 .product .plogo svg{width:28px;height:28px;display:block}
+.product img.plogo{background:none;object-fit:cover;padding:0}
 .product .phead div{display:flex;flex-direction:column;gap:4px;min-width:0}
 .product p{margin:0}
 .product .kind{font-size:.8125rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--c)}
@@ -202,20 +203,6 @@ dl{margin:0}
 .wa .wa-ic svg{width:24px;height:24px;display:block}
 footer{padding-bottom:84px}
 @media (prefers-reduced-motion: reduce){.wa{transition:none}.wa:hover{transform:none}}
-.promo{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(4,20,14,.72);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
-.promo.open{opacity:1;visibility:visible}
-.promo-box{position:relative;width:min(760px,100%);max-height:calc(100vh - 32px);overflow:auto;border-radius:18px;background:#0B0F0D;box-shadow:0 24px 60px rgba(0,0,0,.5);transform:translateY(12px) scale(.98);transition:transform .25s}
-.promo.open .promo-box{transform:none}
-.promo-badge{display:inline-block;margin-right:10px;vertical-align:2px;background:#F5C518;color:#111;font-family:var(--display);font-weight:700;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
-.promo-img{display:block;width:100%;height:auto;aspect-ratio:3/2}
-.promo-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;color:#fff}
-.promo-foot p{margin:0;font-family:var(--display);font-weight:600;font-size:1.0625rem}
-.promo-go{font-family:var(--display);font-weight:700;font-size:1rem;color:#111;background:#F5C518;border-radius:999px;padding:12px 22px;text-decoration:none;white-space:nowrap}
-.promo-go:hover{background:#FFD43B}
-.promo-x{position:absolute;right:12px;top:12px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.62);color:#fff;font-size:26px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.promo-x:hover{background:rgba(0,0,0,.85)}
-.promo-x:focus-visible,.promo-go:focus-visible,.promo a:focus-visible{outline:3px solid #F5C518;outline-offset:3px}
-@media (prefers-reduced-motion: reduce){.promo,.promo-box{transition:none}}
 .send{font-family:var(--display);font-size:1rem;font-weight:600;color:var(--on-fill);background:var(--inv-fill);border:0;border-radius:999px;padding:13px 26px;cursor:pointer}
 .send:hover{opacity:.9}
 .status{font-size:.9375rem;color:var(--muted)}
@@ -298,22 +285,22 @@ img{max-width:100%}
         <p class="sub">Our products</p>
         <div class="products">
           <a class="product" href="https://www.afroqr.com" target="_blank" rel="noopener">
-            <div class="phead"><span class="plogo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM18 18h3v3h-3zM14 20h1M20 14h1"/></svg></span><div><span class="kind">QR platform</span><strong class="pname">AfroQR</strong></div></div>
+            <div class="phead"><img class="plogo" src="img/products/afroqr.png" width="52" height="52" alt="AfroQR logo" loading="lazy"><div><span class="kind">QR platform</span><strong class="pname">AfroQR</strong></div></div>
             <p>QR codes for businesses that want customers to reach their services with a single scan.</p>
             <span class="site">afroqr.com <span aria-hidden="true">↗</span></span>
           </a>
           <a class="product" href="https://afromenu.app" target="_blank" rel="noopener">
-            <div class="phead"><span class="plogo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10"/><path d="M17 21V3c-2 1-3 4-3 8h3"/></svg></span><div><span class="kind">Hospitality</span><strong class="pname">AfroMenu</strong></div></div>
+            <div class="phead"><img class="plogo" src="img/products/afromenu.png" width="52" height="52" alt="AfroMenu logo" loading="lazy"><div><span class="kind">Hospitality</span><strong class="pname">AfroMenu</strong></div></div>
             <p>Digital menus for restaurants, cafés and hotels, opened from a QR code at the table.</p>
             <span class="site">afromenu.app <span aria-hidden="true">↗</span></span>
           </a>
           <a class="product" href="https://afrobooking.app" target="_blank" rel="noopener">
-            <div class="phead"><span class="plogo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M9 15l2 2 4-4"/></svg></span><div><span class="kind">Appointments</span><strong class="pname">AfroBooking</strong></div></div>
+            <div class="phead"><img class="plogo" src="img/products/afrobooking.svg" width="52" height="52" alt="AfroBooking logo" loading="lazy"><div><span class="kind">Appointments</span><strong class="pname">AfroBooking</strong></div></div>
             <p>Online appointment booking for salons, clinics and service businesses, with each business on its own booking page.</p>
             <span class="site">afrobooking.app <span aria-hidden="true">↗</span></span>
           </a>
           <a class="product" href="https://stagetrace.app" target="_blank" rel="noopener">
-            <div class="phead"><span class="plogo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l2 2 3-3"/><path d="M4 13l2 2 3-3"/><path d="M12 7h8M12 14h8"/><path d="M4 20h16"/></svg></span><div><span class="kind">Project delivery</span><strong class="pname">StageTrace</strong></div></div>
+            <div class="phead"><img class="plogo" src="img/products/stagetrace.png" width="52" height="52" alt="StageTrace logo" loading="lazy"><div><span class="kind">Project delivery</span><strong class="pname">StageTrace</strong></div></div>
             <p>Stage-by-stage project tracking: teams upload photos and notes for each checklist item, and clients review and approve them online.</p>
             <span class="site">stagetrace.app <span aria-hidden="true">↗</span></span>
           </a>
@@ -433,28 +420,6 @@ img{max-width:100%}
   <span class="wa-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.2c.2-.5.6-.6 1-.5l.9 1.9c.1.3 0 .5-.2.7l-.5.6c.6 1.2 1.6 2.2 2.8 2.8l.6-.5c.2-.2.5-.3.7-.2l1.9.9c.1.4 0 .8-.5 1-.9.5-2 .5-3-.1a9.700 9.700 0 0 1-3.600-3.600c-.6-1-.6-2.100-.1-3z" fill="#fff" stroke="none"/></svg></span>
   <span>Contact us</span>
 </a>
-<div class="promo" id="promo" role="dialog" aria-modal="true" aria-labelledby="promo-title" aria-hidden="true">
-  <div class="promo-box">
-    <button class="promo-x" id="promo-x" type="button" aria-label="Close">&times;</button>
-    <a href="https://www.afromenu.app" target="_blank" rel="noopener"><img class="promo-img" src="afromenu-launch.jpg" width="1536" height="1024" alt="AfroMenu: smart digital menus and ordering, right from your table"></a>
-    <div class="promo-foot">
-      <p id="promo-title"><span class="promo-badge">New launch</span>AfroMenu is now live!</p>
-      <a class="promo-go" href="https://www.afromenu.app" target="_blank" rel="noopener">Visit afromenu.app &rarr;</a>
-    </div>
-  </div>
-</div>
-<script>
-(function () {
-  var p = document.getElementById('promo'), x = document.getElementById('promo-x'), last;
-  function open() { last = document.activeElement; p.classList.add('open'); p.setAttribute('aria-hidden', 'false'); x.focus(); }
-  function close() { p.classList.remove('open'); p.setAttribute('aria-hidden', 'true'); if (last && last.focus) last.focus(); }
-  x.addEventListener('click', close);
-  p.addEventListener('click', function (e) { if (e.target === p) close(); });
-  p.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setTimeout(close, 50); }); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && p.classList.contains('open')) close(); });
-  setTimeout(open, 700);
-})();
-</script>
 <footer>
   <div class="strip" aria-hidden="true"><span></span><span></span><span></span></div>
   <div class="wrap">
